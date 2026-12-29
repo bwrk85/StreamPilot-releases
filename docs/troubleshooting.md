@@ -8,6 +8,7 @@
 | Plex says **Relay connection** and is slow | Turn on **Remote Access** in Plex, or add your server's own address under **Edit addresses** |
 | A friend's Plex library won't play | StreamPilot shows Plex's reason. It may need Plex Pass or a Remote Watch Pass |
 | Jellyfin or Seerr won't connect away from home | See [watching away from home](setup.md#watching-away-from-home) |
+| StreamPilot changed library while playing | That's [automatic failover](watching.md#automatic-failover). Turn it off under **Settings → Playback** to be asked instead |
 | Playback buffers | Press the gear and pick a lower quality, or **Play from** another library |
 | A title won't play when sent to the TV | The TV plays under its own sign-in. If it can't see the title, choose casting instead |
 | A live channel has no picture | Some devices can't play the older MPEG-2 video some channels use. A TV server can convert it |

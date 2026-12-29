@@ -24,6 +24,9 @@ some, red for none.
 addresses first, then the internet address, then asks Plex where the server is now, and only then
 uses Plex's relay. A relay is slow, and is marked **Relay connection**.
 
+With the same title in more than one library, [automatic failover](watching.md#automatic-failover)
+keeps playing if one drops out.
+
 Playing a friend's library away from their home may need them or you to have Plex Pass or a Remote
 Watch Pass. StreamPilot shows Plex's reason when it's refused.
 

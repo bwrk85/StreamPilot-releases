@@ -23,7 +23,8 @@ own subscriptions.
 | | |
 |---|---|
 | **One home for your libraries** | Plex, Jellyfin and friends' libraries together: Keep watching, what's new, Movies, TV shows and search |
-| **Plays your media** | Built-in player with 4K to 480p quality, direct play or transcode, subtitles and audio choice, next episode, and a move to another library if a stream drops |
+| **Plays your media** | Built-in player with 4K to 480p quality, direct play or transcode, subtitles and audio choice, next episode |
+| **Automatic failover** | If a stream drops out, playback moves to another of your libraries or a friend's and carries on from the same place |
 | **Keeps your place** | Carry on where you left off, copied between your Plex and Jellyfin libraries |
 | **Where to watch** | Every library and streaming service that has a title |
 | **Requests** | Discover movies and series and ask for them through Seerr |
