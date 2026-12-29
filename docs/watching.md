@@ -37,8 +37,24 @@ While playing, press the gear at the bottom right (or the Menu button on a TV re
 Set your defaults, preferred audio and subtitle languages, and next-episode countdown under
 **Settings → Playback**. Phones keep separate choices for Wi-Fi and mobile data.
 
-If a stream drops, StreamPilot carries on from another library that has the title. Turn that off
-under **Playback** to be asked instead.
+## Automatic failover
+
+If the library you're watching from drops out, StreamPilot moves to another library that has the
+title and carries on from the same place, without you doing anything. A short message names the
+library it moved to.
+
+It moves when:
+
+- the stream stops arriving, or the buffer is about to run out,
+- playback keeps stopping to buffer, or stays stuck, or
+- the library doesn't answer when you press Play.
+
+It tries your own libraries at home first, then your own over the internet, then friends'. If a
+friend's copy had to start because yours hadn't answered, StreamPilot moves back to yours once it
+does. A library you choose yourself isn't swapped back like this.
+
+Failover needs the same title in at least one other connected library. To be asked instead of moved
+automatically, turn off **Switch library on a drop-out** under **Settings → Playback**.
 
 ## Keep your place
 
