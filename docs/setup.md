@@ -62,6 +62,14 @@ titles already there have no **Request** button.
 Plex and Jellyfin audio libraries are sorted into audiobooks or music when first found. Change that
 under **Audiobook libraries** and **Music libraries** on the same screen.
 
+## Test your addresses
+
+Wherever you type a server's address, **Test Primary** and **Test Secondary** try the main and the
+second address on their own, so you know each one works before you save. Testing sends no password
+and changes nothing. TV sources have **Test address** and **Test guide**.
+
+An address for away from home may fail while you're on your home network.
+
 ## Tidy your libraries
 
 - **Server names:** give two libraries with the same name your own names, such as *Sam's*.
