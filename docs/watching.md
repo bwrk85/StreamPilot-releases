@@ -37,6 +37,15 @@ While playing, press the gear at the bottom right (or the Menu button on a TV re
 Set your defaults, preferred audio and subtitle languages, and next-episode countdown under
 **Settings → Playback**. Phones keep separate choices for Wi-Fi and mobile data.
 
+## Skip intro and credits
+
+When your server has marked them, **Skip intro** and **Skip credits** appear while you watch. Tap the
+button, or press **OK** on a TV remote; **Back** puts it away. Skipping the credits at the end of an
+episode goes straight to the next one (if **Play the next episode** is on).
+
+- **Plex** finds intros and credits when the server's owner has Plex Pass and has detection turned on.
+- **Jellyfin** needs version 10.10 or later, with a plugin that finds them, such as Intro Skipper.
+
 ## Automatic failover
 
 If the library you're watching from drops out, StreamPilot moves to another library that has the
