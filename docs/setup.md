@@ -119,6 +119,9 @@ forgotten password can't be recovered. For a TV, restore on the phone, then set 
 
 ## Watching away from home
 
+Give a server both its home address and its away address. StreamPilot tries them at once and uses
+whichever answers first, then moves to the home one if it answers too.
+
 - **Plex** usually works already, through plex.tv. If not, turn on **Remote Access** in Plex.
 - **Jellyfin and Seerr:** the simplest way is a VPN such as [Tailscale](https://tailscale.com) on the
   server and your phone. Use the Tailscale address as the second address.
