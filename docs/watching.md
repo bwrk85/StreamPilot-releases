@@ -37,6 +37,16 @@ While playing, press the gear at the bottom right (or the Menu button on a TV re
 Set your defaults, preferred audio and subtitle languages, and next-episode countdown under
 **Settings → Playback**. Phones keep separate choices for Wi-Fi and mobile data.
 
+## Episode pages
+
+Choose an episode on a show's page to open its own page: its artwork, what it's about, when it first
+screened, ratings, and the resolution, audio and subtitles in your copy. From there you can play or
+resume it, start it again, mark it watched or unwatched, open it in Plex or Jellyfin, or play it from
+another library that has it.
+
+- **TV:** press **Left** or **Right** for the previous or next episode. **Up** and **Down** choose a button.
+- **Phone:** swipe, or tap the episode number at either side.
+
 ## Skip intro and credits
 
 When your server has marked them, **Skip intro** and **Skip credits** appear while you watch. Tap the
