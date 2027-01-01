@@ -49,7 +49,8 @@ screened, ratings, and the resolution, audio and subtitles in your copy. From th
 resume it, start it again, mark it watched or unwatched, open it in Plex or Jellyfin, or play it from
 another library that has it.
 
-- **TV:** press **Left** or **Right** for the previous or next episode. **Up** and **Down** choose a button.
+- **TV:** with **Play** highlighted, press **Left** or **Right** for the previous or next episode. Press
+  **Down** for the other buttons, where Left and Right move between them.
 - **Phone:** swipe, or tap the episode number at either side.
 
 ## Skip intro and credits
