@@ -8,6 +8,9 @@ Home starts with **Keep watching**: everything unfinished, latest first. To choo
 rows, open **Settings → Home rows**, or press **Choose Home rows** at the bottom of Home. A row with
 nothing in it stays hidden.
 
+Choose a row's heading, such as **Movies coming soon** or **Trending this week**, to see more of it.
+Popular, trending and coming soon lists keep loading as you scroll.
+
 ## Find something
 
 - **Movies** and **TV shows** show every library together.
