@@ -19,6 +19,11 @@ nothing in it stays hidden.
 
 A title's page shows its cast and crew. Choose someone to see what else they've been in.
 
+## Shows
+
+A show's episodes open on the one you're up to, each with the date it first screened and its
+rating. Move up for earlier ones. Scrolling down keeps the seasons at the top of the screen.
+
 ## Play
 
 Press **Play** to watch from your own library. **Where to watch** lists every place that has the
