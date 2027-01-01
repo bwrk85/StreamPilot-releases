@@ -43,8 +43,7 @@ own subscriptions.
 5. [Profiles and parental limits](docs/profiles.md)
 6. [Troubleshooting](docs/troubleshooting.md)
 
-The same instructions are in the app under **Help** in the menu. On a TV, **Send to my phone** shows
-a guide as a QR code to read on your phone.
+The same instructions are in the app under **Help** in the menu.
 
 ## Privacy
 
