@@ -78,6 +78,12 @@ each server. Streaming services don't share progress.
 With [Seerr connected](setup.md#seerr-requests), a title you don't have shows **Request**. See what
 you've asked for under **Requests** in the menu.
 
+## Release dates
+
+A title your libraries don't have yet lists when it comes out, on its **Overview**: cinema, digital
+and disc for a movie, and each season and the next episode for a series. Dates are for your country
+where known; US dates are marked.
+
 ## Play on a TV from your phone
 
 1. Put your phone and the TV on the same Wi-Fi.
