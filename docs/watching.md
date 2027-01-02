@@ -27,6 +27,10 @@ A title's page shows its cast and crew. Choose someone to see what else they've 
 A show's episodes open on the one you're up to, each with the date it first screened and its
 rating. Move up for earlier ones. Scrolling down keeps the seasons at the top of the screen.
 
+Every season and episode is listed, even for a show you don't have, so you can read about any of
+them. In a show you have, an episode you lack says **Missing**, or **Not aired yet** if it hasn't
+screened. A show you don't have just lists its details, with **Request** as usual.
+
 ## Play
 
 Press **Play** to watch from your own library. **Where to watch** lists every place that has the
@@ -50,7 +54,7 @@ Set your defaults, preferred audio and subtitle languages, and next-episode coun
 Choose an episode on a show's page to open its own page: its artwork, what it's about, when it first
 screened, ratings, and the resolution, audio and subtitles in your copy. From there you can play or
 resume it, start it again, mark it watched or unwatched, open it in Plex or Jellyfin, or play it from
-another library that has it.
+another library that has it. An episode you don't have shows its details, with nothing to play.
 
 - **TV:** with **Play** highlighted, press **Left** or **Right** for the previous or next episode. Press
   **Down** for the other buttons, where Left and Right move between them.
