@@ -28,7 +28,7 @@ A show's episodes open on the one you're up to, each with the date it first scre
 rating. Move up for earlier ones. Scrolling down keeps the seasons at the top of the screen.
 
 Every season and episode is listed, even for a show you don't have, so you can read about any of
-them. In a show you have, an episode you lack says **Missing**, or **Not aired yet** if it hasn't
+them. In a show you have, an episode you lack says **Missing**, or **Upcoming** if it hasn't
 screened. A show you don't have just lists its details, with **Request** as usual.
 
 ## Play
